@@ -1,0 +1,1622 @@
+
+.georgiev-services-section {
+    padding: 230px 0;
+    background: #f7f8fa;
+}
+
+.georgiev-services-intro {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.georgiev-services-description {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #626262;
+    margin: 25px 0;
+}
+
+.georgiev-services-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px 25px;
+    background: #fff8df;
+    border: 1px solid #f3df9c;
+    border-left: 4px solid #ffcc00;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.georgiev-services-notice > i {
+    font-size: 26px;
+    color: #b38a00;
+    margin-top: 3px;
+}
+
+.georgiev-services-notice strong {
+    display: block;
+    font-size: 16px;
+    color: #292929;
+    margin-bottom: 6px;
+}
+
+.georgiev-services-notice p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #6b6040;
+    margin: 0;
+}
+
+/* Service navigation */
+
+.georgiev-service-tabs.nav-tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    border: none;
+    margin: 0 0 30px;
+    padding: 0;
+}
+
+.georgiev-service-tabs.nav-tabs::before,
+.georgiev-service-tabs.nav-tabs::after {
+    display: none;
+}
+
+.georgiev-service-tabs.nav-tabs > li {
+    float: none;
+    margin: 0;
+    min-width: 0;
+}
+
+.georgiev-service-tabs.nav-tabs > li > a {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    height: 100%;
+    min-height: 135px;
+    padding: 25px 18px;
+    margin: 0;
+    background: #ffcc00;
+    border: 2px solid #ffcc00;
+    border-radius: 10px;
+    color: #242424;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.georgiev-service-tabs.nav-tabs > li > a > i:first-child {
+    font-size: 30px;
+}
+
+.georgiev-service-tabs.nav-tabs > li > a:hover {
+    background: #efbd00;
+    border-color: #efbd00;
+    color: #242424;
+}
+
+.georgiev-service-tabs.nav-tabs > li > a:focus-visible {
+    outline: 3px solid #292929;
+    outline-offset: 3px;
+}
+
+/* Active service */
+
+.georgiev-service-tabs.nav-tabs > li.active > a,
+.georgiev-service-tabs.nav-tabs > li.active > a:hover,
+.georgiev-service-tabs.nav-tabs > li.active > a:focus {
+    background: #242424;
+    border: 2px solid #ffcc00;
+    color: #ffcc00;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.georgiev-service-tabs .service-active-icon {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 17px;
+    opacity: 0;
+}
+
+.georgiev-service-tabs > li.active .service-active-icon {
+    opacity: 1;
+}
+
+/* Service content */
+
+.georgiev-service-content {
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-top: 4px solid #ffcc00;
+    border-radius: 10px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.04);
+}
+
+.georgiev-service-heading {
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #242424;
+    margin: 0 0 20px;
+}
+
+.georgiev-service-text {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #666666;
+    margin-bottom: 25px;
+}
+
+/* Pricing tables */
+
+.georgiev-price-table {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.georgiev-price-table > thead > tr > th {
+    padding: 16px 20px;
+    background: #242424;
+    color: #ffcc00;
+    font-size: 15px;
+    border-bottom: none;
+}
+
+.georgiev-price-table > tbody > tr > td {
+    padding: 16px 20px;
+    font-size: 15px;
+    vertical-align: middle;
+    border-top: 1px solid #eeeeee;
+}
+
+.georgiev-price-table > tbody > tr:nth-child(even) {
+    background: #f8f8f8;
+}
+
+.georgiev-price-table > tbody > tr:hover {
+    background: #fff8df;
+}
+
+.georgiev-price-table .service-price {
+    font-weight: 700;
+    color: #242424;
+    white-space: nowrap;
+}
+
+/* Tablets */
+
+@media (max-width: 991px) {
+    .georgiev-service-tabs.nav-tabs {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .georgiev-services-section {
+        padding: 60px 0;
+    }
+
+    .georgiev-service-content {
+        padding: 30px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+    .georgiev-services-section {
+        margin: 125px 0;
+    }
+
+    .georgiev-services-intro {
+        margin-bottom: 25px;
+    }
+
+    .georgiev-services-description {
+        font-size: 15px;
+    }
+
+    .georgiev-services-notice {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .georgiev-service-tabs.nav-tabs {
+        grid-template-columns: 1fr;
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .georgiev-service-tabs.nav-tabs > li > a {
+        flex-direction: row;
+        justify-content: flex-start;
+        min-height: 62px;
+        padding: 15px 40px 15px 18px;
+        gap: 15px;
+        text-align: left;
+        font-size: 14px;
+    }
+
+    .georgiev-service-tabs.nav-tabs > li > a > i:first-child {
+        font-size: 22px;
+        width: 25px;
+        flex-shrink: 0;
+        text-align: center;
+    }
+
+    .georgiev-service-tabs .service-active-icon {
+        top: 50%;
+        right: 15px;
+        transform: translateY(-50%);
+    }
+
+    .georgiev-service-content {
+        padding: 22px 15px;
+    }
+
+    .georgiev-service-heading {
+        font-size: 23px;
+    }
+
+    .georgiev-service-text {
+        font-size: 15px;
+    }
+
+    .georgiev-price-table > thead > tr > th,
+    .georgiev-price-table > tbody > tr > td {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+.georgiev-service-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    align-items: start;
+    gap: 30px;
+}
+
+.georgiev-service-main {
+    min-width: 0;
+}
+
+.georgiev-service-main .georgiev-service-content {
+    width: 100%;
+    min-height: 350px;
+}
+
+.georgiev-service-sidebar {
+    position: sticky;
+    top: 120px;
+    align-self: start;
+    min-width: 0;
+}
+
+.georgiev-contact-card {
+    position: relative;
+    padding: 35px 25px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-top: 4px solid #ffcc00;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.georgiev-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 22px;
+    background: #ffcc00;
+    color: #242424;
+    border-radius: 50%;
+    font-size: 30px;
+}
+
+.georgiev-contact-subtitle {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #967800;
+}
+
+.georgiev-contact-card h3 {
+    margin: 0 0 15px;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #242424;
+}
+
+.georgiev-contact-card p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+.georgiev-contact-divider {
+    height: 1px;
+    background: #eeeeee;
+    margin: 25px 0;
+}
+
+.georgiev-contact-label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #777777;
+}
+
+.georgiev-contact-phone {
+    display: block;
+    margin-bottom: 22px;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #242424;
+    text-decoration: none;
+}
+
+.georgiev-contact-phone:hover {
+    color: #967800;
+}
+
+.georgiev-contact-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 16px 20px;
+    background: #ffcc00;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #242424;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-contact-button:hover,
+.georgiev-contact-button:focus {
+    background: #242424;
+    color: #ffcc00;
+    text-decoration: none;
+}
+
+.georgiev-contact-note {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 20px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #777777;
+}
+
+.georgiev-contact-note i {
+    color: #967800;
+}
+
+/* Tablets and mobile */
+
+@media (max-width: 991px) {
+    .georgiev-service-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .georgiev-service-sidebar {
+        position: static;
+        top: auto;
+    }
+
+    .georgiev-contact-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 575px) {
+    .georgiev-service-layout {
+        gap: 20px;
+    }
+
+    .georgiev-contact-card {
+        padding: 25px 20px;
+    }
+
+    .georgiev-contact-card h3 {
+        font-size: 23px;
+    }
+
+    .georgiev-contact-phone {
+        font-size: 25px;
+    }
+}
+
+
+/* Login section */
+
+.georgiev-login-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 100px 20px 100px;
+    background: #f7f8fa;
+}
+
+/* Login card */
+
+.georgiev-login-card {
+    width: 100%;
+    max-width: 470px;
+    padding: 40px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-top: 4px solid #ffcc00;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* Login header */
+
+.georgiev-login-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.georgiev-login-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 22px;
+    background: #ffcc00;
+    color: #242424;
+    border-radius: 50%;
+    font-size: 32px;
+}
+
+.georgiev-login-subtitle {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #967800;
+}
+
+.georgiev-login-header h1 {
+    margin: 0 0 12px;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #242424;
+}
+
+.georgiev-login-header p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #777777;
+}
+
+/* Login form */
+
+.georgiev-login-form {
+    width: 100%;
+}
+
+.georgiev-login-group {
+    margin-bottom: 24px;
+}
+
+.georgiev-login-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #242424;
+}
+
+.georgiev-login-input-wrapper {
+    position: relative;
+}
+
+.georgiev-login-input-wrapper > i {
+    position: absolute;
+    top: 50%;
+    left: 18px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #999999;
+    pointer-events: none;
+    transition: color 0.2s ease;
+}
+
+.georgiev-login-input {
+    display: block;
+    width: 100%;
+    height: 55px;
+    padding: 15px 15px 15px 48px;
+    background: #f8f9fa;
+    border: 1px solid #e3e3e3;
+    border-radius: 7px;
+    font-size: 14px;
+    color: #242424;
+    outline: none;
+    box-shadow: none;
+    transition: border-color 0.2s ease,
+                background 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.georgiev-login-input::placeholder {
+    color: #999999;
+    opacity: 1;
+}
+
+.georgiev-login-input:focus {
+    background: #ffffff;
+    border-color: #ffcc00;
+    box-shadow: 0 0 0 3px rgba(255, 204, 0, 0.15);
+}
+
+.georgiev-login-input-wrapper:focus-within > i {
+    color: #b38a00;
+}
+
+/* Login button */
+
+.georgiev-login-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 55px;
+    padding: 16px 20px;
+    margin-top: 30px;
+    background: #ffcc00;
+    border: 2px solid #ffcc00;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #242424;
+    cursor: pointer;
+    transition: background 0.2s ease,
+                color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.georgiev-login-button:hover {
+    background: #242424;
+    border-color: #242424;
+    color: #ffcc00;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+.georgiev-login-button:focus-visible {
+    outline: 3px solid #242424;
+    outline-offset: 3px;
+}
+
+.georgiev-login-button i {
+    font-size: 18px;
+}
+
+/* Forgot password */
+
+.georgiev-login-forgot-password {
+    margin-top: 22px;
+    text-align: center;
+}
+
+.georgiev-login-forgot-password a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #777777;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.georgiev-login-forgot-password a:hover {
+    color: #967800;
+    text-decoration: underline;
+}
+
+/* Validation errors */
+
+.georgiev-login-input.georgiev-login-input-error {
+    border-color: #dc3545;
+    background: #fffafa;
+}
+
+.georgiev-login-input.georgiev-login-input-error:focus {
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+.georgiev-login-error {
+    display: flex;
+    align-items: flex-start;
+    gap: 7px;
+    margin-top: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #dc3545;
+}
+
+.georgiev-login-error i {
+    margin-top: 3px;
+}
+
+/* Session status */
+
+.georgiev-login-success {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px;
+    margin-bottom: 25px;
+    background: #edf8ef;
+    border: 1px solid #cce8d1;
+    border-radius: 7px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #287d3c;
+}
+
+.georgiev-login-success i {
+    margin-top: 4px;
+}
+
+/* Login footer */
+
+.georgiev-login-footer {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #eeeeee;
+    text-align: center;
+}
+
+.georgiev-login-footer a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #777777;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.georgiev-login-footer a:hover {
+    color: #967800;
+}
+
+/* Tablets */
+
+@media (max-width: 991px) {
+    .georgiev-login-section {
+        padding: 180px 20px 80px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+    .georgiev-login-section {
+        min-height: auto;
+        padding: 160px 15px 60px;
+    }
+
+    .georgiev-login-card {
+        padding: 30px 22px;
+    }
+
+    .georgiev-login-header {
+        margin-bottom: 28px;
+    }
+
+    .georgiev-login-header h1 {
+        font-size: 24px;
+    }
+
+    .georgiev-login-header p {
+        font-size: 14px;
+    }
+
+    .georgiev-login-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 28px;
+    }
+
+    .georgiev-login-input {
+        height: 52px;
+        font-size: 16px;
+    }
+
+    .georgiev-login-button {
+        min-height: 52px;
+    }
+
+    .georgiev-login-footer a {
+        font-size: 12px;
+    }
+}
+
+
+/* Registration */
+
+.georgiev-register-card {
+    max-width: 500px;
+}
+
+.georgiev-register-existing-account {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 25px;
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: center;
+    color: #777777;
+}
+
+.georgiev-register-existing-account a {
+    font-weight: 600;
+    color: #967800;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.georgiev-register-existing-account a:hover {
+    color: #242424;
+    text-decoration: underline;
+}
+
+@media (max-width: 575px) {
+    .georgiev-register-existing-account {
+        flex-direction: column;
+        gap: 3px;
+        font-size: 13px;
+    }
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.georgiev-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+.georgiev-header *,
+.georgiev-mobile-sidebar * {
+    box-sizing: border-box;
+}
+
+.georgiev-header a,
+.georgiev-mobile-sidebar a {
+    text-decoration: none;
+}
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.georgiev-header-topbar {
+    background: #242424;
+    color: #ffffff;
+}
+
+.georgiev-header-topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 43px;
+    gap: 20px;
+}
+
+.georgiev-header-topbar-contacts,
+.georgiev-header-topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.georgiev-header-topbar-contacts a,
+.georgiev-header-topbar-right > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #e4e4e4;
+    transition: color 0.2s ease;
+}
+
+.georgiev-header-topbar-contacts i,
+.georgiev-header-topbar-right > span i {
+    color: #ffcc00;
+    font-size: 15px;
+}
+
+.georgiev-header-topbar-contacts a:hover {
+    color: #ffcc00;
+}
+
+.georgiev-header-facebook {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 5px;
+    color: #ffffff;
+    font-size: 14px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-header-facebook:hover {
+    background: #ffcc00;
+    color: #242424;
+}
+
+/* =========================================
+   MAIN HEADER
+========================================= */
+
+.georgiev-header-main {
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.georgiev-header-main-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 90px;
+    gap: 25px;
+}
+
+.georgiev-header-logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    width: 210px;
+}
+
+.georgiev-header-logo a {
+    display: block;
+    width: 100%;
+}
+
+.georgiev-header-logo img {
+    display: block;
+    width: 100%;
+    max-width: 210px;
+    height: auto;
+    max-height: 70px;
+    object-fit: contain;
+}
+
+/* =========================================
+   DESKTOP NAVIGATION
+========================================= */
+
+.georgiev-desktop-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.georgiev-navigation {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.georgiev-desktop-navigation .georgiev-navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.georgiev-navigation > li {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.georgiev-desktop-navigation .georgiev-navigation > li > a {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 90px;
+    padding: 0;
+    color: #242424;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+
+.georgiev-desktop-navigation .georgiev-navigation > li > a > i {
+    display: none;
+}
+
+.georgiev-desktop-navigation .georgiev-navigation > li > a::after {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 4px;
+    background: #ffcc00;
+    border-radius: 3px 3px 0 0;
+    content: "";
+    transition: width 0.25s ease;
+}
+
+.georgiev-desktop-navigation .georgiev-navigation > li > a:hover,
+.georgiev-desktop-navigation .georgiev-navigation > li > a.active {
+    color: #967800;
+}
+
+.georgiev-desktop-navigation .georgiev-navigation > li > a:hover::after,
+.georgiev-desktop-navigation .georgiev-navigation > li > a.active::after {
+    width: 100%;
+}
+
+/* =========================================
+   HEADER ACTIONS
+========================================= */
+
+.georgiev-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+}
+
+.georgiev-header-contact-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 12px 20px;
+    background: #ffcc00;
+    border: 1px solid #ffcc00;
+    border-radius: 7px;
+    color: #242424;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-header-contact-button:hover {
+    background: #242424;
+    border-color: #242424;
+    color: #ffcc00;
+}
+
+.georgiev-header-contact-button i {
+    font-size: 17px;
+}
+
+/* =========================================
+   MOBILE HAMBURGER
+========================================= */
+
+.georgiev-mobile-toggle {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 46px;
+    height: 46px;
+    padding: 10px;
+    background: #ffcc00;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.georgiev-mobile-toggle span {
+    display: block;
+    width: 23px;
+    height: 2px;
+    background: #242424;
+    border-radius: 2px;
+}
+
+/* =========================================
+   MOBILE OVERLAY
+========================================= */
+
+.georgiev-mobile-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    background: rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.georgiev-mobile-overlay.is-active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+body.georgiev-menu-open {
+    overflow: hidden;
+    overscroll-behavior: none;
+}
+
+/* =========================================
+   MOBILE SIDEBAR
+========================================= */
+
+.georgiev-mobile-sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    width: 390px;
+    max-width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    background: #ffffff;
+    box-shadow: -10px 0 50px rgba(0, 0, 0, 0.15);
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                visibility 0.35s ease;
+}
+
+.georgiev-mobile-sidebar.is-active {
+    transform: translateX(0);
+    visibility: visible;
+}
+
+/* Sidebar header */
+
+.georgiev-mobile-sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+    gap: 15px;
+    padding: 22px 25px;
+    border-bottom: 3px solid #ffcc00;
+    background: #ffffff;
+}
+
+.georgiev-mobile-sidebar-logo {
+    width: 190px;
+    min-width: 0;
+}
+
+.georgiev-mobile-sidebar-logo img {
+    display: block;
+    width: 100%;
+    max-height: 65px;
+    height: auto;
+    object-fit: contain;
+}
+
+.georgiev-mobile-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    background: #f3f4f6;
+    border: none;
+    border-radius: 7px;
+    color: #242424;
+    font-size: 19px;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-mobile-close:hover {
+    background: #242424;
+    color: #ffffff;
+}
+
+/* Scrollable sidebar content */
+
+.georgiev-mobile-sidebar-body {
+    flex: 1;
+    min-height: 0;
+    padding: 28px 25px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #d5d5d5 transparent;
+}
+
+/* Introduction */
+
+.georgiev-mobile-intro {
+    margin-bottom: 30px;
+}
+
+.georgiev-mobile-eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    color: #967800;
+}
+
+.georgiev-mobile-intro h2 {
+    margin: 0 0 12px;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #242424;
+}
+
+.georgiev-mobile-intro p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #777777;
+}
+
+/* =========================================
+   MOBILE NAVIGATION
+========================================= */
+
+.georgiev-mobile-navigation {
+    margin-bottom: 30px;
+}
+
+.georgiev-mobile-section-label {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #999999;
+}
+
+.georgiev-mobile-navigation .georgiev-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.georgiev-mobile-navigation .georgiev-navigation > li > a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 54px;
+    padding: 15px;
+    background: #f7f8fa;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    color: #242424;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-mobile-navigation .georgiev-navigation > li > a > i {
+    width: 23px;
+    flex-shrink: 0;
+    font-size: 18px;
+    text-align: center;
+    color: #777777;
+}
+
+.georgiev-mobile-navigation .georgiev-navigation > li > a > span {
+    flex: 1;
+}
+
+.georgiev-mobile-navigation .georgiev-navigation > li > a::after {
+    font-family: FontAwesome;
+    font-size: 17px;
+    color: #999999;
+    content: "\f105";
+}
+
+.georgiev-mobile-navigation .georgiev-navigation > li > a:hover {
+    background: #fff5cc;
+}
+
+.georgiev-mobile-navigation .georgiev-navigation > li > a.active {
+    background: #ffcc00;
+    border-color: #ffcc00;
+    color: #242424;
+}
+
+.georgiev-mobile-navigation .georgiev-navigation > li > a.active > i,
+.georgiev-mobile-navigation .georgiev-navigation > li > a.active::after {
+    color: #242424;
+}
+
+/* =========================================
+   MOBILE CONTACT CARD
+========================================= */
+
+.georgiev-mobile-contact-card {
+    position: relative;
+    overflow: hidden;
+    padding: 28px 22px;
+    margin-bottom: 28px;
+    background: #242424;
+    border-top: 4px solid #ffcc00;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.georgiev-mobile-contact-card::before {
+    position: absolute;
+    top: -65px;
+    right: -65px;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 204, 0, 0.04);
+    border: 25px solid rgba(255, 204, 0, 0.04);
+    border-radius: 50%;
+    pointer-events: none;
+    content: "";
+}
+
+.georgiev-mobile-contact-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin: 0 auto 18px;
+    background: #ffcc00;
+    border-radius: 50%;
+    color: #242424;
+    font-size: 25px;
+}
+
+.georgiev-mobile-contact-eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ffcc00;
+}
+
+.georgiev-mobile-contact-card h3 {
+    margin: 0 0 12px;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+.georgiev-mobile-contact-card p {
+    margin: 0 0 22px;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #bbbbbb;
+}
+
+.georgiev-mobile-contact-number {
+    display: block;
+    margin-bottom: 20px;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+.georgiev-mobile-contact-number:hover {
+    color: #ffcc00;
+}
+
+.georgiev-mobile-call-button,
+.georgiev-mobile-message-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 15px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-mobile-call-button {
+    margin-bottom: 10px;
+    background: #ffcc00;
+    border: 1px solid #ffcc00;
+    color: #242424;
+}
+
+.georgiev-mobile-call-button:hover {
+    background: #e6b800;
+    color: #242424;
+}
+
+.georgiev-mobile-message-button {
+    background: transparent;
+    border: 1px solid #555555;
+    color: #ffffff;
+}
+
+.georgiev-mobile-message-button:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: #242424;
+}
+
+/* =========================================
+   CONTACT DETAILS
+========================================= */
+
+.georgiev-mobile-contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.georgiev-mobile-contact-details > a,
+.georgiev-mobile-location {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.georgiev-mobile-detail-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    background: #fff5cc;
+    border-radius: 8px;
+    font-size: 17px;
+    color: #967800;
+}
+
+.georgiev-mobile-contact-details span {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 11px;
+    line-height: 1.5;
+    color: #999999;
+}
+
+.georgiev-mobile-contact-details strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    color: #242424;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   SIDEBAR FOOTER
+========================================= */
+
+.georgiev-mobile-sidebar-footer {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-shrink: 0;
+    padding: 20px 25px;
+    padding-bottom: max(20px, env(safe-area-inset-bottom));
+    background: #f7f8fa;
+    border-top: 1px solid #eeeeee;
+}
+
+.georgiev-mobile-facebook {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    background: #242424;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 17px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-mobile-facebook:hover {
+    background: #ffcc00;
+    color: #242424;
+}
+
+.georgiev-mobile-sidebar-footer p {
+    margin: 0;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #888888;
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.georgiev-header a:focus-visible,
+.georgiev-header button:focus-visible,
+.georgiev-mobile-sidebar a:focus-visible,
+.georgiev-mobile-sidebar button:focus-visible {
+    outline: 2px solid #b38a00;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .georgiev-header-main-inner {
+        gap: 20px;
+    }
+
+    .georgiev-header-logo {
+        width: 180px;
+    }
+
+    .georgiev-desktop-navigation .georgiev-navigation {
+        gap: 18px;
+    }
+
+    .georgiev-desktop-navigation .georgiev-navigation > li > a {
+        font-size: 13px;
+    }
+
+    .georgiev-header-contact-button {
+        padding: 12px 15px;
+    }
+
+}
+
+@media (max-width: 991px) {
+
+    .georgiev-header-topbar,
+    .georgiev-desktop-navigation {
+        display: none;
+    }
+
+    .georgiev-header-main-inner {
+        min-height: 80px;
+    }
+
+    .georgiev-header-logo {
+        width: 200px;
+    }
+
+    .georgiev-mobile-toggle {
+        display: flex;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .georgiev-header-main-inner {
+        min-height: 75px;
+        gap: 10px;
+    }
+
+    .georgiev-header-logo {
+        width: 175px;
+        max-width: 55%;
+    }
+
+    .georgiev-header-actions {
+        gap: 8px;
+    }
+
+    .georgiev-header-contact-button {
+        width: 44px;
+        min-height: 44px;
+        padding: 0;
+        background: #f7f8fa;
+        border-color: #eeeeee;
+    }
+
+    .georgiev-header-contact-button span {
+        display: none;
+    }
+
+    .georgiev-mobile-toggle {
+        width: 44px;
+        height: 44px;
+    }
+
+    .georgiev-mobile-sidebar {
+        width: 350px;
+        max-width: 92%;
+    }
+
+    .georgiev-mobile-sidebar-header {
+        padding: 18px 20px;
+    }
+
+    .georgiev-mobile-sidebar-logo {
+        width: 165px;
+    }
+
+    .georgiev-mobile-sidebar-body {
+        padding: 25px 20px;
+    }
+
+    .georgiev-mobile-sidebar-footer {
+        padding: 18px 20px;
+        padding-bottom: max(18px, env(safe-area-inset-bottom));
+    }
+
+    .georgiev-mobile-contact-card {
+        padding: 25px 18px;
+    }
+
+    .georgiev-mobile-contact-number {
+        font-size: 24px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .georgiev-mobile-sidebar,
+    .georgiev-mobile-overlay {
+        transition: none;
+    }
+
+}

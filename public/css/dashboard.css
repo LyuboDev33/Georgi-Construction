@@ -1,0 +1,1049 @@
+.georgiev-admin-section {
+    min-height: 100vh;
+    padding: 60px 0 100px;
+    background: #f7f8fa;
+}
+
+.georgiev-admin-layout {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+}
+
+.georgiev-admin-main {
+    min-width: 0;
+    margin-bottom: 300px;
+}
+
+.georgiev-admin-sidebar-wrapper {
+    position: sticky;
+    top: 120px;
+    align-self: start;
+    min-width: 0;
+}
+
+/* Sidebar */
+
+.georgiev-admin-sidebar {
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+}
+
+.georgiev-admin-sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 25px 20px;
+    background: #242424;
+    border-bottom: 4px solid #ffcc00;
+}
+
+.georgiev-admin-sidebar-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #ffcc00;
+    color: #242424;
+    border-radius: 9px;
+    font-size: 23px;
+}
+
+.georgiev-admin-sidebar-header span {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #ffcc00;
+}
+
+.georgiev-admin-sidebar-header h3 {
+    margin: 0;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #ffffff;
+}
+
+/* Admin user */
+
+.georgiev-admin-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 22px 20px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.georgiev-admin-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    background: #fff5cc;
+    border: 1px solid #f3df9c;
+    border-radius: 50%;
+    color: #967800;
+    font-size: 20px;
+}
+
+.georgiev-admin-user-info {
+    min-width: 0;
+}
+
+.georgiev-admin-user-info strong {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    margin-bottom: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #242424;
+}
+
+.georgiev-admin-user-info span {
+    display: block;
+    font-size: 12px;
+    color: #888888;
+}
+
+/* Navigation */
+
+.georgiev-admin-navigation {
+    padding: 25px 15px;
+}
+
+.georgiev-admin-nav-label {
+    display: block;
+    padding: 0 12px;
+    margin-bottom: 15px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: #999999;
+}
+
+.georgiev-admin-navigation ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.georgiev-admin-navigation ul li {
+    padding: 0;
+    margin: 0 0 6px;
+}
+
+.georgiev-admin-navigation ul li:last-child {
+    margin-bottom: 0;
+}
+
+.georgiev-admin-navigation ul li a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 49px;
+    padding: 13px 14px;
+    background: transparent;
+    border-radius: 7px;
+    color: #555555;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-admin-navigation ul li a > i:first-child {
+    width: 20px;
+    flex-shrink: 0;
+    font-size: 17px;
+    text-align: center;
+}
+
+.georgiev-admin-navigation ul li a span {
+    flex: 1;
+}
+
+.georgiev-admin-nav-arrow {
+    font-size: 16px;
+    opacity: 0.5;
+}
+
+.georgiev-admin-navigation ul li a:hover {
+    background: #fff8df;
+    color: #242424;
+}
+
+.georgiev-admin-navigation ul li a.active {
+    background: #ffcc00;
+    color: #242424;
+}
+
+.georgiev-admin-navigation ul li a.active .georgiev-admin-nav-arrow {
+    opacity: 1;
+}
+
+/* Sidebar footer */
+
+.georgiev-admin-sidebar-footer {
+    padding: 20px 15px;
+    border-top: 1px solid #eeeeee;
+}
+
+.georgiev-admin-sidebar-footer form {
+    padding: 0;
+    margin: 0;
+}
+
+.georgiev-admin-website-link,
+.georgiev-admin-logout {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 13px 14px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: left;
+    text-decoration: none;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-admin-website-link {
+    margin-bottom: 8px;
+    background: #f7f8fa;
+    color: #555555;
+}
+
+.georgiev-admin-website-link:hover {
+    background: #eeeeee;
+    color: #242424;
+}
+
+.georgiev-admin-logout {
+    background: #fff1f1;
+    color: #c0392b;
+    cursor: pointer;
+}
+
+.georgiev-admin-logout:hover {
+    background: #c0392b;
+    color: #ffffff;
+}
+
+.georgiev-admin-website-link i,
+.georgiev-admin-logout i {
+    width: 20px;
+    flex-shrink: 0;
+    font-size: 17px;
+    text-align: center;
+}
+
+/* Welcome card */
+
+.georgiev-admin-welcome {
+    padding: 35px;
+    margin-bottom: 35px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-top: 4px solid #ffcc00;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.04);
+}
+
+.georgiev-admin-welcome-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    margin-bottom: 20px;
+    background: #fff5cc;
+    border-radius: 5px;
+    color: #967800;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.georgiev-admin-welcome h1 {
+    margin: 0 0 15px;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #242424;
+    overflow-wrap: anywhere;
+}
+
+.georgiev-admin-welcome p {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #666666;
+}
+
+/* Section heading */
+
+.georgiev-admin-section-heading {
+    margin-bottom: 25px;
+}
+
+.georgiev-admin-section-heading h2 {
+    margin: 0 0 10px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #242424;
+}
+
+.georgiev-admin-section-heading p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #777777;
+}
+
+/* Dashboard cards */
+
+.georgiev-admin-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.georgiev-admin-feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.03);
+    text-decoration: none;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease,
+                transform 0.2s ease;
+}
+
+.georgiev-admin-feature-card:hover {
+    border-color: #ffcc00;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transform: translateY(-4px);
+    text-decoration: none;
+}
+
+.georgiev-admin-feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin-bottom: 22px;
+    background: #ffcc00;
+    color: #242424;
+    border-radius: 10px;
+    font-size: 27px;
+}
+
+.georgiev-admin-feature-card h3 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.4;
+    color: #242424;
+}
+
+.georgiev-admin-feature-card p {
+    margin: 0 0 25px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #777777;
+}
+
+.georgiev-admin-feature-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding-top: 18px;
+    margin-top: auto;
+    border-top: 1px solid #eeeeee;
+    font-size: 13px;
+    font-weight: 700;
+    color: #967800;
+}
+
+.georgiev-admin-feature-link i {
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.georgiev-admin-feature-card:hover .georgiev-admin-feature-link i {
+    transform: translateX(4px);
+}
+
+/* Dashboard notice */
+
+.georgiev-admin-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 22px;
+    margin-top: 30px;
+    background: #fff8df;
+    border: 1px solid #f3df9c;
+    border-left: 4px solid #ffcc00;
+    border-radius: 8px;
+}
+
+.georgiev-admin-notice > i {
+    margin-top: 3px;
+    font-size: 24px;
+    color: #b38a00;
+}
+
+.georgiev-admin-notice strong {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 15px;
+    color: #242424;
+}
+
+.georgiev-admin-notice p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #6b6040;
+}
+
+/* Keyboard navigation */
+
+.georgiev-admin-sidebar a:focus-visible,
+.georgiev-admin-sidebar button:focus-visible,
+.georgiev-admin-feature-card:focus-visible {
+    outline: 3px solid #967800;
+    outline-offset: 3px;
+}
+
+/* Tablets */
+
+@media (max-width: 991px) {
+    .georgiev-admin-section {
+        padding: 200px 0 80px;
+    }
+
+    .georgiev-admin-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 25px;
+    }
+
+    .georgiev-admin-sidebar-wrapper {
+        position: static;
+        top: auto;
+    }
+
+    .georgiev-admin-welcome {
+        padding: 28px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+    .georgiev-admin-section {
+        padding: 40px 0 60px;
+    }
+
+    .georgiev-admin-layout {
+        gap: 20px;
+    }
+
+    .georgiev-admin-cards {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 15px;
+    }
+
+    .georgiev-admin-welcome {
+        padding: 22px;
+        margin-bottom: 25px;
+    }
+
+    .georgiev-admin-welcome h1 {
+        font-size: 24px;
+    }
+
+    .georgiev-admin-welcome p {
+        font-size: 14px;
+    }
+
+    .georgiev-admin-section-heading h2 {
+        font-size: 21px;
+    }
+
+    .georgiev-admin-feature-card {
+        padding: 22px;
+    }
+
+    .georgiev-admin-notice {
+        padding: 16px;
+        gap: 12px;
+    }
+}
+
+
+/* Admin form card */
+
+.georgiev-admin-form-card {
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.04);
+    margin-top: 30px;
+}
+
+.georgiev-admin-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.georgiev-admin-form-group {
+    min-width: 0;
+    margin-bottom: 24px;
+}
+
+.georgiev-admin-form-group label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #242424;
+}
+
+.georgiev-admin-input {
+    display: block;
+    width: 100%;
+    min-height: 50px;
+    padding: 12px 15px;
+    background: #f8f9fa;
+    border: 1px solid #e3e3e3;
+    border-radius: 7px;
+    outline: none;
+    color: #242424;
+    font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.georgiev-admin-input:focus {
+    background: #ffffff;
+    border-color: #ffcc00;
+    box-shadow: 0 0 0 3px rgba(255, 204, 0, 0.15);
+}
+
+.georgiev-admin-input::placeholder {
+    color: #999999;
+}
+
+.georgiev-admin-form-hint {
+    display: block;
+    margin-top: 8px;
+    font-size: 12px;
+    line-height: 1.7;
+    color: #888888;
+}
+
+.georgiev-admin-form-error {
+    display: block;
+    margin-top: 8px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #c0392b;
+}
+
+/* TinyMCE */
+
+.georgiev-pricing-editor {
+    display: block;
+    width: 100%;
+    min-height: 300px;
+    padding: 15px;
+    border: 1px solid #e3e3e3;
+    border-radius: 7px;
+    resize: vertical;
+}
+
+.georgiev-admin-form-group .tox-tinymce {
+    border: 1px solid #e3e3e3;
+    border-radius: 8px;
+}
+
+/* Primary button */
+
+.georgiev-admin-primary-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 13px 24px;
+    background: #ffcc00;
+    border: 1px solid #ffcc00;
+    border-radius: 7px;
+    color: #242424;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-admin-primary-button:hover {
+    background: #242424;
+    border-color: #242424;
+    color: #ffcc00;
+}
+
+/* Success message */
+
+.georgiev-admin-alert {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 20px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.georgiev-admin-alert-success {
+    background: #edf8ef;
+    border: 1px solid #cce8d1;
+    color: #287d3c;
+}
+
+.georgiev-admin-alert i {
+    font-size: 20px;
+}
+
+/* Existing services heading */
+
+.georgiev-admin-services-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 45px;
+}
+
+.georgiev-admin-service-count {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #fff5cc;
+    border: 1px solid #f3df9c;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #967800;
+    white-space: nowrap;
+}
+
+/* Existing services */
+
+.georgiev-admin-services-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.georgiev-admin-service-item {
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+}
+
+.georgiev-admin-service-item[open] {
+    border-color: #e6c13b;
+}
+
+.georgiev-admin-service-summary {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    cursor: pointer;
+    list-style: none;
+    border-radius: 10px;
+    transition: background 0.2s ease;
+}
+
+.georgiev-admin-service-summary::-webkit-details-marker {
+    display: none;
+}
+
+.georgiev-admin-service-summary::marker {
+    content: "";
+}
+
+.georgiev-admin-service-summary:hover {
+    background: #fffdf3;
+}
+
+.georgiev-admin-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #fff5cc;
+    border-radius: 8px;
+    color: #967800;
+    font-size: 22px;
+}
+
+.georgiev-admin-service-information {
+    flex: 1;
+    min-width: 0;
+}
+
+.georgiev-admin-service-information h3 {
+    margin: 0 0 6px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    color: #242424;
+}
+
+.georgiev-admin-service-information span {
+    display: block;
+    font-size: 12px;
+    line-height: 1.5;
+    color: #888888;
+    overflow-wrap: anywhere;
+}
+
+.georgiev-admin-service-edit-label {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 8px 12px;
+    background: #f7f8fa;
+    border-radius: 6px;
+    color: #555555;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.georgiev-admin-service-chevron {
+    font-size: 20px;
+    color: #888888;
+    transition: transform 0.2s ease;
+}
+
+.georgiev-admin-service-item[open] .georgiev-admin-service-chevron {
+    transform: rotate(180deg);
+}
+
+.georgiev-admin-service-body {
+    padding: 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+/* Service actions */
+
+.georgiev-admin-service-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding-top: 20px;
+    margin-top: 25px;
+    border-top: 1px solid #eeeeee;
+}
+
+.georgiev-admin-service-actions form {
+    margin: 0;
+}
+
+.georgiev-admin-preview-button,
+.georgiev-admin-delete-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 42px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.georgiev-admin-preview-button {
+    background: #f1f2f4;
+    color: #555555;
+}
+
+.georgiev-admin-preview-button:hover {
+    background: #242424;
+    color: #ffffff;
+}
+
+.georgiev-admin-delete-button {
+    background: #fff1f1;
+    color: #c0392b;
+}
+
+.georgiev-admin-delete-button:hover {
+    background: #c0392b;
+    color: #ffffff;
+}
+
+/* Empty state */
+
+.georgiev-admin-empty {
+    padding: 45px 25px;
+    background: #ffffff;
+    border: 1px dashed #d9d9d9;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.georgiev-admin-empty > i {
+    margin-bottom: 20px;
+    font-size: 42px;
+    color: #b38a00;
+}
+
+.georgiev-admin-empty h3 {
+    margin: 0 0 12px;
+    font-size: 19px;
+    font-weight: 700;
+    color: #242424;
+}
+
+.georgiev-admin-empty p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #888888;
+}
+
+/* Responsive */
+
+@media (max-width: 767px) {
+    .georgiev-admin-form-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 0;
+    }
+
+    .georgiev-admin-form-card,
+    .georgiev-admin-service-body {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 575px) {
+    .georgiev-admin-form-card,
+    .georgiev-admin-service-body {
+        padding: 16px;
+    }
+
+    .georgiev-admin-input {
+        font-size: 16px;
+    }
+
+    .georgiev-admin-services-heading {
+        flex-wrap: wrap;
+    }
+
+    .georgiev-admin-service-summary {
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .georgiev-admin-service-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 17px;
+    }
+
+    .georgiev-admin-service-information h3 {
+        font-size: 14px;
+    }
+
+    .georgiev-admin-service-edit-label {
+        display: none;
+    }
+
+    .georgiev-admin-primary-button,
+    .georgiev-admin-preview-button,
+    .georgiev-admin-delete-button,
+    .georgiev-admin-service-actions form {
+        width: 100%;
+    }
+}
+
+/* Admin toast notification */
+
+.georgiev-admin-toast {
+    position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 380px;
+    max-width: calc(100% - 40px);
+    padding: 20px;
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-left: 5px solid #22a06b;
+    border-radius: 10px;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.13);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateX(30px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease;
+}
+
+.georgiev-admin-toast.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(0);
+}
+
+.georgiev-admin-toast-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    background: #e8f7ef;
+    color: #22a06b;
+    border-radius: 50%;
+    font-size: 23px;
+}
+
+.georgiev-admin-toast-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.georgiev-admin-toast-content strong {
+    display: block;
+    margin-bottom: 5px;
+    color: #242424;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.georgiev-admin-toast-content p {
+    margin: 0;
+    color: #666666;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.georgiev-admin-toast-close {
+    align-self: flex-start;
+    padding: 0;
+    background: transparent;
+    border: none;
+    color: #999999;
+    font-size: 15px;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.georgiev-admin-toast-close:hover {
+    color: #242424;
+}
+
+/* Error notification */
+
+.georgiev-admin-toast.is-error {
+    border-left-color: #dc3545;
+}
+
+.georgiev-admin-toast.is-error .georgiev-admin-toast-icon {
+    background: #fcebec;
+    color: #dc3545;
+}
+
+/* AJAX validation */
+
+.georgiev-admin-input.is-invalid {
+    border-color: #dc3545 !important;
+    background-color: #fffafa;
+}
+
+.georgiev-admin-input.is-invalid:focus {
+    box-shadow: 0 0 0 3px rgba(220, 53, 69, 0.1);
+}
+
+.georgiev-admin-form-error.js-field-error:empty {
+    display: none;
+}
+
+.georgiev-admin-form-error.js-field-error:not(:empty) {
+    display: block;
+    margin-top: 7px;
+    color: #dc3545;
+    font-size: 13px;
+}
+
+/* Loading button */
+
+.georgiev-admin-primary-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+/* Mobile */
+
+@media (max-width: 575px) {
+
+    .georgiev-admin-toast {
+        top: 15px;
+        right: 15px;
+        left: 15px;
+        width: auto;
+        max-width: none;
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .georgiev-admin-toast-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+}
