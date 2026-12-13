@@ -152,14 +152,7 @@
                                                     URL адрес (Slug)
                                                 </label>
 
-                                                <input
-                                                    type="text"
-                                                    name="slug"
-                                                    id="slug-{{ $service->id }}"
-                                                    class="georgiev-admin-input"
-                                                    value="{{ $service->slug }}"
-                                                    required
-                                                >
+                                                <p>{{  $service->slug  }}</p>
 
                                                 <span
                                                     class="georgiev-admin-form-error js-field-error"
@@ -345,31 +338,6 @@
 
                                 </div>
 
-                                <div class="georgiev-admin-form-group">
-
-                                    <label for="slug">
-                                        URL адрес (Slug)
-                                    </label>
-
-                                    <input
-                                        type="text"
-                                        name="slug"
-                                        id="slug"
-                                        class="georgiev-admin-input"
-                                        value="{{ $errors->createService->any() ? old('slug') : '' }}"
-                                        placeholder="машинна-шпакловка"
-                                        required
-                                    >
-
-                                    @error('slug', 'createService')
-
-                                        <span class="georgiev-admin-form-error">
-                                            {{ $message }}
-                                        </span>
-
-                                    @enderror
-
-                                </div>
 
                             </div>
 

@@ -39,7 +39,7 @@
 
                     <div class="georgiev-login-input-wrapper">
 
-                        <i class="fa fa-user-o" aria-hidden="true"></i>
+                        <i class="fa-solid fa-user" aria-hidden="true"></i>
 
                         <input
                             type="text"
@@ -72,7 +72,7 @@
 
                     <div class="georgiev-login-input-wrapper">
 
-                        <i class="fa fa-envelope-o" aria-hidden="true"></i>
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
 
                         <input
                             type="email"

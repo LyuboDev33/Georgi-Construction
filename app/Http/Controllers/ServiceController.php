@@ -5,8 +5,9 @@ namespace App\Http\Controllers;
 use App\Models\Service;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
-use Illuminate\Validation\Rule;
 use Illuminate\Support\Facades\File;
+use Illuminate\Support\Str;
+use Illuminate\Validation\Rule;
 
 class ServiceController extends Controller
 {
@@ -28,19 +29,28 @@ class ServiceController extends Controller
     }
 
     /**
-     * Create a service
+     * Create a service.
      *
-     * @param Request
+     * @param Request $request
      * @return RedirectResponse
      */
     public function create(Request $request): RedirectResponse
     {
         $validated = $request->validateWithBag('createService', [
             'name' => 'required|string|max:255',
-            'slug' => 'required|string|max:255|unique:services,slug',
             'view' => 'required|string|max:255',
             'pricing' => 'nullable|string',
         ]);
+
+        $baseSlug = Str::slug($validated['name']);
+        $slug = $baseSlug;
+        $counter = 2;
+
+        while (Service::where('slug', $slug)->exists()) {
+            $slug = $baseSlug . '-' . $counter++;
+        }
+
+        $validated['slug'] = $slug;
 
         Service::create($validated);
 
@@ -48,7 +58,7 @@ class ServiceController extends Controller
     }
 
     /**
-     * Update the service info
+     * Update the service info.
      *
      * @param Request $request
      * @param Service $service
@@ -57,7 +67,6 @@ class ServiceController extends Controller
     {
         $validated = $request->validate([
             'name' => 'required|string|max:255',
-            'slug' => ['required', 'string', 'max:255', Rule::unique('services', 'slug')->ignore($service->id)],
             'view' => 'required|string|max:255',
             'pricing' => 'nullable|string',
         ]);

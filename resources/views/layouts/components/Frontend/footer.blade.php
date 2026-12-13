@@ -46,20 +46,15 @@
                             </li>
 
                             <li>
-                                <a href="#">
+                                <a href="{{ route('services') }}">
                                     <i class="fa fa-angle-right"></i>Услуги и цени
                                 </a>
                             </li>
 
-                            <li>
-                                <a href="#">
-                                    <i class="fa fa-angle-right"></i>Галерия
-                                </a>
-                            </li>
 
 
                             <li>
-                                <a href="#">
+                                <a href="{{ route('contact') }}">
                                     <i class="fa fa-angle-right"></i>Контакти
                                 </a>
                             </li>
@@ -87,8 +82,8 @@
                             </li>
 
                             <li>
-                                <a href="#">
-                                    <i class="fa fa-facebook-square"></i>
+                                <a target="_blank" href="https://www.facebook.com/profile.php?id=100018902225247">
+                                   <i class="fa-brands fa-facebook"></i>
                                     Последвайте ни във Facebook
                                 </a>
                             </li>
@@ -131,7 +126,7 @@
                     <div class="copyright_icon_wrapper">
                         <ul class="copyright_icons">
 
-                      
+
 
                             <li>
                                 <a href="{{ route('legal.condtions') }}">

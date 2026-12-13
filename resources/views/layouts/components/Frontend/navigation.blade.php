@@ -16,21 +16,21 @@
 
     <li>
         <a href="{{ route('kratko-cv') }}" class="{{ request()->routeIs('kratko-cv') ? 'active' : '' }}">
-            <i class="fa fa-user-o"></i>
+            <i class="fa-solid fa-user"></i>
             <span>Моето СВ</span>
         </a>
     </li>
 
     <li>
         <a href="{{ route('about')}}" class="{{ request()->routeIs('about') ? 'active' : '' }}">
-            <i class="fa fa-user-o"></i>
+           <i class="fa-solid fa-user"></i>
             <span>За нас</span>
         </a>
     </li>
 
     <li>
         <a href="{{ route('contact') }}" class="{{ request()->routeIs('contact') ? 'active' : '' }}">
-            <i class="fa fa-envelope-o"></i>
+            <i class="fa-solid fa-envelope"></i>
             <span>Контакти</span>
         </a>
     </li>

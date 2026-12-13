@@ -14,7 +14,7 @@
                     </a>
 
                     <a href="mailto:georgiev.2973@abv.bg">
-                        <i class="fa fa-envelope-o"></i>
+                       <i class="fa-solid fa-envelope"></i>
                         <span>georgiev.2973@abv.bg</span>
                     </a>
 
@@ -27,8 +27,11 @@
                         София, България
                     </span>
 
-                    <a href="#" class="georgiev-header-facebook" aria-label="Facebook">
-                        <i class="fa fa-facebook"></i>
+                    <a target="_blank"
+                        href="https://www.facebook.com/profile.php?id=100018902225247"
+                        class="georgiev-header-facebook"
+                        aria-label="Facebook">
+                        <i class="fa-brands fa-facebook"></i>
                     </a>
 
                 </div>
@@ -168,7 +171,7 @@
             </a>
 
             {{-- <a href="{{ route('contact') }}" class="georgiev-mobile-message-button">
-                <i class="fa fa-envelope-o"></i>
+                <i class="fa-solid fa-envelope"></i>
                 Изпратете запитване
             </a> --}}
 
@@ -178,7 +181,7 @@
 
             <a href="mailto:georgiev.2973@abv.bg">
                 <div class="georgiev-mobile-detail-icon">
-                    <i class="fa fa-envelope-o"></i>
+                    <i class="fa-solid fa-envelope"></i>
                 </div>
 
                 <div>
@@ -207,7 +210,7 @@
     <div class="georgiev-mobile-sidebar-footer">
 
         <a href="#" class="georgiev-mobile-facebook" aria-label="Facebook">
-            <i class="fa fa-facebook"></i>
+            <i class="fa-brands fa-facebook"></i>
         </a>
 
         <p>

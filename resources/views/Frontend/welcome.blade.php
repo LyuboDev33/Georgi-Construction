@@ -2,8 +2,10 @@
 
     @section('SEO')
         <title>Вътрешни и външни довършителни ремонти | Георгиев73 ООД</title>
-        <meta name="description" content="Георгиев73 ООД – вътрешни и външни довършителни ремонти, машинно боядисване на халета, фасади и промишлени сгради, изграждане на монолитни и сглобяеми къщи. Качествен ремонт, договор, срок и гаранция.">
-        <meta name="keywords" content="Георгиев73, Георги Георгиев, ремонти, довършителни ремонти, вътрешни ремонти, външни ремонти, машинно боядисване, боядисване на халета, боядисване на фасади, строителство до ключ, монолитни къщи, стоманени конструкции">
+        <meta name="description"
+            content="Георгиев73 ООД – вътрешни и външни довършителни ремонти, машинно боядисване на халета, фасади и промишлени сгради, изграждане на монолитни и сглобяеми къщи. Качествен ремонт, договор, срок и гаранция.">
+        <meta name="keywords"
+            content="Георгиев73, Георги Георгиев, ремонти, довършителни ремонти, вътрешни ремонти, външни ремонти, машинно боядисване, боядисване на халета, боядисване на фасади, строителство до ключ, монолитни къщи, стоманени конструкции">
         <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
         <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
         <meta name="author" content="Георгиев73 ООД">
@@ -15,11 +17,14 @@
         <meta property="og:type" content="website">
         <meta property="og:site_name" content="Георгиев73 ООД">
         <meta property="og:title" content="Вътрешни и външни довършителни ремонти | Георгиев73 ООД">
-        <meta property="og:description" content="Качествен ремонт, договор, срок и гаранция. Професионални строителни услуги, машинно боядисване и цялостни довършителни ремонти.">
+        <meta property="og:description"
+            content="Качествен ремонт, договор, срок и гаранция. Професионални строителни услуги, машинно боядисване и цялостни довършителни ремонти.">
         <meta property="og:url" content="{{ url('/') }}">
         <meta property="og:locale" content="bg_BG">
-        <meta property="og:image" content="https://i0.wp.com/georgiev73.wordpress.com/wp-content/uploads/2026/08/1000007025.jpg?fit=904%2C1200&amp;ssl=1">
-        <meta property="og:image:secure_url" content="https://i0.wp.com/georgiev73.wordpress.com/wp-content/uploads/2026/08/1000007025.jpg?fit=904%2C1200&amp;ssl=1">
+        <meta property="og:image"
+            content="https://i0.wp.com/georgiev73.wordpress.com/wp-content/uploads/2026/08/1000007025.jpg?fit=904%2C1200&amp;ssl=1">
+        <meta property="og:image:secure_url"
+            content="https://i0.wp.com/georgiev73.wordpress.com/wp-content/uploads/2026/08/1000007025.jpg?fit=904%2C1200&amp;ssl=1">
         <meta property="og:image:type" content="image/jpeg">
         <meta property="og:image:width" content="904">
         <meta property="og:image:height" content="1200">
@@ -28,8 +33,10 @@
         {{-- Twitter Cards --}}
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="Вътрешни и външни довършителни ремонти | Георгиев73 ООД">
-        <meta name="twitter:description" content="Качествен ремонт, договор, срок и гаранция. Професионални строителни услуги и машинно боядисване.">
-        <meta name="twitter:image" content="https://i0.wp.com/georgiev73.wordpress.com/wp-content/uploads/2026/08/1000007025.jpg?fit=904%2C1200&amp;ssl=1&amp;w=1200">
+        <meta name="twitter:description"
+            content="Качествен ремонт, договор, срок и гаранция. Професионални строителни услуги и машинно боядисване.">
+        <meta name="twitter:image"
+            content="https://i0.wp.com/georgiev73.wordpress.com/wp-content/uploads/2026/08/1000007025.jpg?fit=904%2C1200&amp;ssl=1&amp;w=1200">
         <meta name="twitter:image:alt" content="Георгиев73 ООД – професионални строителни услуги">
 
         {{-- Structured Data --}}
@@ -122,13 +129,13 @@
 
                         <div class="gh-hero-image">
                             <img src="{{ asset('images/about/georgi-portrait.jpg') }}"
-                                 alt="Георги Георгиев – строителен техник и специалист по довършителни ремонти"
-                                 fetchpriority="high">
+                                alt="Георги Георгиев – строителен техник и специалист по довършителни ремонти"
+                                fetchpriority="high">
                         </div>
 
                         <div class="gh-hero-person">
                             <div class="gh-person-icon">
-                                <i class="fa fa-hard-hat"></i>
+                               <i class="fa-solid fa-helmet-safety"></i>
                             </div>
 
                             <div>
@@ -157,7 +164,7 @@
                     </div>
 
                     <div class="gh-advantage">
-                        <i class="fa fa-file-text-o"></i>
+                        <i class="fa-solid fa-file-lines"></i>
                         <div>
                             <h3>Работа с договор</h3>
                             <p>Ясно договорени условия и срокове.</p>
@@ -194,8 +201,8 @@
                     <h2>Нашите <span>строителни услуги</span></h2>
 
                     <p>
-                        От довършителни ремонти на жилища до боядисване
-                        на промишлени обекти и цялостно изграждане на къщи.
+                        От довършителни ремонти и изкопни дейности
+                        до цялостно изграждане на жилищни и промишлени обекти.
                     </p>
                 </div>
 
@@ -203,9 +210,8 @@
 
                     <article class="gh-service-card">
                         <div class="gh-service-image">
-                            <img src="{{ asset('images/home/services/interior.jpg') }}"
-                                 alt="Вътрешни довършителни ремонти"
-                                 loading="lazy">
+                            <img src="{{ asset('/images/services/vutreshni-remonti.jpg') }}"
+                                alt="Вътрешни довършителни ремонти" loading="lazy">
                         </div>
 
                         <div class="gh-service-content">
@@ -220,22 +226,21 @@
                                 шпакловка, боядисване и довършителни строителни дейности.
                             </p>
 
-                            <a href="#gh-contact">
-                                Направете запитване <i class="fa fa-angle-right"></i>
+                            <a href="tel:+359897383637">
+                                <i class="fa fa-phone"></i> 0897 38 36 37
                             </a>
                         </div>
                     </article>
 
                     <article class="gh-service-card">
                         <div class="gh-service-image">
-                            <img src="{{ asset('images/home/services/exterior.jpg') }}"
-                                 alt="Външни ремонти и обновяване на фасади"
-                                 loading="lazy">
+                            <img src="{{ asset('/images/services/vunshni-remonti.jpg') }}"
+                                alt="Външни ремонти и обновяване на фасади" loading="lazy">
                         </div>
 
                         <div class="gh-service-content">
                             <div class="gh-service-icon">
-                                <i class="fa fa-building-o"></i>
+                              <i class="fa-solid fa-building"></i>
                             </div>
 
                             <h3>Външни ремонти и фасади</h3>
@@ -246,69 +251,42 @@
                                 търговски и промишлени сгради.
                             </p>
 
-                            <a href="#gh-contact">
-                                Направете запитване <i class="fa fa-angle-right"></i>
+                            <a href="tel:+359897383637">
+                                <i class="fa fa-phone"></i> 0897 38 36 37
                             </a>
                         </div>
                     </article>
 
                     <article class="gh-service-card">
                         <div class="gh-service-image">
-                            <img src="{{ asset('images/home/services/painting.jpg') }}"
-                                 alt="Професионално машинно боядисване"
-                                 loading="lazy">
+                            <img src="{{ asset('/images/services/izkopni-deinosti.png') }}"
+                                alt="Професионални изкопни дейности" loading="lazy">
                         </div>
 
                         <div class="gh-service-content">
                             <div class="gh-service-icon">
-                                <i class="fa fa-paint-brush"></i>
+                                <i class="fa fa-truck"></i>
                             </div>
 
-                            <h3>Машинно боядисване</h3>
+                            <h3>Изкопни дейности</h3>
 
                             <p>
-                                Професионално боядисване на големи площи,
-                                халета, складове, спортни зали и промишлени
-                                сгради със специализирана техника.
+                                Професионално извършване на изкопни дейности,
+                                подготовка на терени, изкопи за основи и
+                                инфраструктурни обекти със специализирана техника.
                             </p>
 
-                            <a href="#gh-contact">
-                                Направете запитване <i class="fa fa-angle-right"></i>
+                            <a href="tel:+359897383637">
+                                <i class="fa fa-phone"></i> 0897 38 36 37
                             </a>
                         </div>
                     </article>
 
-                    <article class="gh-service-card">
-                        <div class="gh-service-image">
-                            <img src="{{ asset('images/home/services/tiles.jpg') }}"
-                                 alt="Полагане на фаянс и облицовки"
-                                 loading="lazy">
-                        </div>
-
-                        <div class="gh-service-content">
-                            <div class="gh-service-icon">
-                                <i class="fa fa-th-large"></i>
-                            </div>
-
-                            <h3>Фаянс и облицовки</h3>
-
-                            <p>
-                                Полагане на фаянс, теракот и облицовки
-                                при ремонт и обновяване на жилищни,
-                                хотелски и търговски помещения.
-                            </p>
-
-                            <a href="#gh-contact">
-                                Направете запитване <i class="fa fa-angle-right"></i>
-                            </a>
-                        </div>
-                    </article>
 
                     <article class="gh-service-card">
                         <div class="gh-service-image">
-                            <img src="{{ asset('images/home/services/construction.jpg') }}"
-                                 alt="Строителство на монолитни къщи"
-                                 loading="lazy">
+                            <img src="{{ asset('/images/services/monolitna.jpg') }}"
+                                alt="Строителство на монолитни къщи" loading="lazy">
                         </div>
 
                         <div class="gh-service-content">
@@ -324,17 +302,16 @@
                                 до завършването на обекта до ключ.
                             </p>
 
-                            <a href="#gh-contact">
-                                Направете запитване <i class="fa fa-angle-right"></i>
+                            <a href="tel:+359897383637">
+                                <i class="fa fa-phone"></i> 0897 38 36 37
                             </a>
                         </div>
                     </article>
 
                     <article class="gh-service-card">
                         <div class="gh-service-image">
-                            <img src="{{ asset('images/home/services/steel.jpg') }}"
-                                 alt="Сглобяеми къщи и стоманени конструкции"
-                                 loading="lazy">
+                            <img src="{{ asset('/images/services/metalna-konstrurkciya.jpg') }}"
+                                alt="Сглобяеми къщи и стоманени конструкции" loading="lazy">
                         </div>
 
                         <div class="gh-service-content">
@@ -350,17 +327,24 @@
                                 на необходимите довършителни дейности.
                             </p>
 
-                            <a href="#gh-contact">
-                                Направете запитване <i class="fa fa-angle-right"></i>
+                            <a href="tel:+359897383637">
+                                <i class="fa fa-phone"></i> 0897 38 36 37
                             </a>
                         </div>
                     </article>
 
                 </div>
             </div>
+
+            <div class="gh-floating-services" id="gh-floating-services">
+                <a href="{{ route('services') }}">
+                    Разгледай услугите
+                    <i class="fa fa-angle-up"></i>
+                </a>
+            </div>
         </section>
 
-             <!-- Counter section -->
+        <!-- Counter section -->
         <div class="counter_section">
             <div class="counter_overlay">
 
@@ -450,8 +434,7 @@
 
                     <div class="gh-about-visual">
                         <img src="{{ asset('/images/willcomen.jpeg') }}"
-                             alt="Георги Георгиев – професионален опит в строителството"
-                             loading="lazy">
+                            alt="Георги Георгиев – професионален опит в строителството" loading="lazy">
 
                         <div class="gh-about-label">
                             <strong>3 поколения</strong>
@@ -521,7 +504,7 @@
             </div>
         </section>
 
-           <!-- Contact section -->
+        <!-- Contact section -->
         <section class="gh-contact gh-section" id="gh-contact">
             <div class="container">
                 <div class="gh-contact-grid">
@@ -587,7 +570,7 @@
 
 
                             <a href="mailto:georgiev.2973@abv.bg">
-                                <i class="fa fa-envelope-o"></i>
+                                <i class="fa-solid fa-envelope"></i>
                                 georgiev.2973@abv.bg
                                 <i class="fa fa-angle-right"></i>
                             </a>
@@ -621,9 +604,8 @@
                     @foreach ($images as $image)
                         <a href="{{ $image }}" class="gh-gallery-item" data-fancybox="home-gallery">
 
-                            <img src="{{ $image }}"
-                                 alt="Реализиран строителен проект от Георгиев73 ООД"
-                                 loading="lazy">
+                            <img src="{{ $image }}" alt="Реализиран строителен проект от Георгиев73 ООД"
+                                loading="lazy">
 
                             <span class="gh-gallery-overlay">
                                 <i class="fa fa-search-plus"></i>
@@ -648,21 +630,35 @@
     </div>
 
     <script>
+        $(document).ready(function() {
+            initializeFancybox();
+            initializeFloatingServices();
+        });
 
+        function initializeFancybox() {
+            $('[data-fancybox]').fancybox({
+                loop: true,
+                buttons: ["zoom", "slideShow", "fullScreen", "thumbs", "close"],
+                animationEffect: "zoom",
+                transitionEffect: "slide",
+                transitionDuration: 400,
+                infobar: true,
+                arrows: true
+            });
+        }
 
-$(document).ready(function () {
-    $('[data-fancybox]').fancybox({
-        loop: true,
-        buttons: ["zoom", "slideShow", "fullScreen", "thumbs", "close"],
-        animationEffect: "zoom",
-        transitionEffect: "slide",
-        transitionDuration: 400,
-        infobar: true,
-        arrows: true
-    });
-});
+        function initializeFloatingServices() {
+            const section = document.getElementById('gh-services');
+            const button = document.getElementById('gh-floating-services');
 
+            if (!section || !button) return;
 
+            const observer = new IntersectionObserver(function(entries) {
+                button.classList.toggle('active', entries[0].isIntersecting);
+            });
+
+            observer.observe(section);
+        }
     </script>
 
 </x-frontend>

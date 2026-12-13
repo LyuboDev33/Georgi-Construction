@@ -53,7 +53,7 @@
                 <!-- Email -->
                 <a href="mailto:georgiev.2973@abv.bg" class="gc-card">
                     <div class="gc-icon">
-                        <i class="fa fa-envelope-o"></i>
+                        <i class="fa-solid fa-envelope"></i>
                     </div>
 
                     <div class="gc-card-content">

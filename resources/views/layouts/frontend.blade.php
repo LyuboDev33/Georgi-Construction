@@ -5,7 +5,6 @@
 
 <head>
     <meta charset="utf-8" />
-    <title>The Billtro HTML Template</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <meta name="description" content="smart pest" />
     <meta name="keywords" content="The Billtro /construction/ builder" />
@@ -21,8 +20,8 @@
         href="{{ asset('css/meanmenu.css') }}?v={{ filemtime(public_path('css/meanmenu.css')) }}">
     <link rel="stylesheet" type="text/css"
         href="{{ asset('css/slicknav.min.css') }}?v={{ filemtime(public_path('css/slicknav.min.css')) }}">
-    <link rel="stylesheet" type="text/css"
-        href="{{ asset('css/font-awesome.min.css') }}?v={{ filemtime(public_path('css/font-awesome.min.css')) }}">
+    {{-- <link rel="stylesheet" type="text/css"
+        href="{{ asset('css/font-awesome.min.css') }}?v={{ filemtime(public_path('css/font-awesome.min.css')) }}"> --}}
     <link rel="stylesheet" type="text/css"
         href="{{ asset('css/owl.carousel.css') }}?v={{ filemtime(public_path('css/owl.carousel.css')) }}">
     <link rel="stylesheet" type="text/css"
@@ -49,6 +48,9 @@
     <!-- favicon link-->
     <link rel="shortcut icon" type="image/icon"
         href="{{ asset('/images/favicon-gerogi.ico') }}?v={{ filemtime(public_path('/images/favicon-gerogi.ico')) }}" />
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
 
         <script defer src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js" integrity="sha512-uURl+ZXMBrF4AwGaWmEetzrd+J5/8NRkWAvJx5sbPSSuOb0bZLqf+tOzniObO00BjHa/dD7gub9oCGMLPQHtQA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 

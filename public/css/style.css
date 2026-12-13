@@ -83,6 +83,11 @@ h6,
     font-weight: 400;
     margin: 0;
     padding: 0;
+    margin-bottom: 10px;
+}
+
+img {
+    max-width: 100%;
 }
 
 p,
@@ -2784,7 +2789,7 @@ header .serach-header .searchbox.open {
 }
 
 .counter_cntnt_box:hover .tb_icon:before {
-    background: rgba(107, 107, 107, 0.3);
+    /* background: rgba(107, 107, 107, 0.3); */
     border-right: 231px solid transparent;
     border-top: 144px solid transparent;
     -webkit-transition: all 0.5s;
@@ -3500,7 +3505,7 @@ header .serach-header .searchbox.open {
     -o-transition: all .5s;
     transition: all .5s;
 }
-
+/*
 .ft_blog_text h5 a:hover {
     color: #dbbb0a;
     -webkit-transition: all .5s;
@@ -3569,9 +3574,7 @@ header .serach-header .searchbox.open {
     font-size: 18px;
 }
 
-.wrapper_second_useful_2 ul li a {
-    text-transform: lowercase;
-}
+
 
 .section3_copyright_middle {
     float: right;
@@ -3630,7 +3633,7 @@ header .serach-header .searchbox.open {
 .page_title_section {
     float: left;
     width: 100%;
-    padding-top: 140px;
+    padding-top: 160px;
     padding-bottom: 34px;
     background: url(../images/page_header_bg.jpg) no-repeat center center;
     background-size: cover;
@@ -3648,11 +3651,7 @@ header .serach-header .searchbox.open {
     opacity: 0.85;
 }
 
-.page_header {
-    padding-bottom: 0;
-    border-bottom: 0;
-    margin-top: 30px;
-}
+
 
 .page_header h1 {
     font-size: 32px;
@@ -3695,7 +3694,7 @@ header .serach-header .searchbox.open {
 
 @media (max-width : 766px) {
     .page_header h1 {
-        font-size: 35px;
+        font-size: 16px;
         line-height: 44px;
     }
 }
@@ -4321,7 +4320,7 @@ header .serach-header .searchbox.open {
     font-size: 16px;
     font-weight: 500;
     font-family: 'Montserrat', sans-serif;
-}
+} */
 
 .tb_btm_link_left li:first-child {
     margin-top: 5px;
@@ -6062,7 +6061,7 @@ nav ul li:last-child>ul {
 .georgiev-home .gh-hero {
     position: relative;
     padding: 20px 0;
-    background: linear-gradient(120deg, #f8f8f5, #efeee8);
+    background: linear-gradient(135deg, #ffffff 0%, #fff9e8 50%, #f5e6b8 100%);
 }
 
 .georgiev-home .gh-hero-grid {
@@ -7058,6 +7057,6 @@ nav ul li:last-child>ul {
 
 .georgiev-service-tabs > li > a:hover .service-price-button,
 .georgiev-service-tabs > li.active .service-price-button {
-    background: #222;
+    background: #424242;
     color: #fff;
 }

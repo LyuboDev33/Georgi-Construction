@@ -237,7 +237,7 @@
     </div>
 
     <!-- Company history -->
- 
+
 
     <!-- Company banner -->
     <div class="tb_botm_png_img_wrapper">
@@ -955,23 +955,13 @@
 
                                 </li>
 
-                                <li>
 
-                                    <a href="https://wa.me/359897383637" target="_blank" rel="noopener noreferrer">
-
-                                        <i class="fa fa-whatsapp"></i>
-
-                                        Пишете ни в WhatsApp
-
-                                    </a>
-
-                                </li>
 
                                 <li>
 
                                     <a href="mailto:georgiev.2973@abv.bg">
 
-                                        <i class="fa fa-envelope-o"></i>
+                                        <i class="fa-solid fa-envelope"></i>
 
                                         georgiev.2973@abv.bg
 
