@@ -492,7 +492,7 @@
                         </div>
 
                         <div class="gh-actions">
-                            <a href="{{ url('/kratko-cv') }}" class="gh-btn gh-btn-primary">
+                            <a href="{{ route('kratko-cv') }}" class="gh-btn gh-btn-primary">
                                 Повече за мен
                                 <i class="fa fa-angle-right"></i>
                             </a>
