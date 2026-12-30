@@ -348,13 +348,13 @@
         <div class="counter_section">
             <div class="counter_overlay">
 
-                <div class="cnt_overlay_left_img">
+                {{-- <div class="cnt_overlay_left_img">
                     <img src="{{ asset('images/cnt_ruler.png') }}" alt="">
                 </div>
 
                 <div class="cnt_overlay_right_img">
                     <img src="{{ asset('images/cnt_ruler2.png') }}" alt="">
-                </div>
+                </div> --}}
 
                 <section class="counter-section section-padding" data-stellar-background-ratio="0.5">
                     <div class="container text-center">
